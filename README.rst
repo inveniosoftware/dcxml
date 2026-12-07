@@ -9,9 +9,6 @@
 .. image:: https://img.shields.io/github/license/inveniosoftware/dcxml.svg
         :target: https://github.com/inveniosoftware/dcxml/blob/master/LICENSE
 
-.. image:: https://img.shields.io/travis/inveniosoftware/dcxml.svg
-        :target: https://travis-ci.org/inveniosoftware/dcxml
-
 .. image:: https://img.shields.io/coveralls/inveniosoftware/dcxml.svg
         :target: https://coveralls.io/r/inveniosoftware/dcxml
 
